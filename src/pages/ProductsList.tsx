@@ -63,7 +63,7 @@ const ProductsList = () => {
         <div className="flex flex-col">
           Category
           <select
-          className='rounded-lg border border-blue-600'
+            className="rounded-lg border border-blue-600"
             value={categoryFilter}
             onChange={(e) => handleCategory(e.target.value as CategoryType)}
           >
@@ -76,7 +76,7 @@ const ProductsList = () => {
         <div className="flex flex-col">
           Order
           <select
-          className='rounded-lg border border-blue-600'
+            className="rounded-lg border border-blue-600"
             value={order}
             onChange={(e) => setOrder(e.target.value as OrderType)}
           >
@@ -87,7 +87,7 @@ const ProductsList = () => {
         <div className="flex flex-col">
           Sort
           <select
-          className='rounded-lg border border-blue-600'
+            className="rounded-lg border border-blue-600"
             value={sort}
             onChange={(e) => setSort(e.target.value as SortType)}
           >
@@ -106,7 +106,7 @@ const ProductsList = () => {
       ))}
       <div className="flex flex-row p-2 gap-2 justify-center border-t border-blue-600 my-2">
         <button
-        className='bg-blue-700 text-white p-4 rounded-sm'
+          className="bg-blue-700 text-white p-4 rounded-sm"
           type="button"
           onClick={() => setCurrentPage((p) => p - 1)}
           disabled={currentPage === 1}
@@ -114,13 +114,13 @@ const ProductsList = () => {
           Prev
         </button>
         <div className="flex items-center">
-  <span className="items-middle">
-    {currentPage} of {totalPages}
-  </span>
-</div>
+          <span className="items-middle">
+            {currentPage} of {totalPages}
+          </span>
+        </div>
 
         <button
-        className='bg-blue-700 text-white p-4 rounded-sm'
+          className="bg-blue-700 text-white p-4 rounded-sm"
           type="button"
           onClick={() => setCurrentPage((p) => p + 1)}
           disabled={currentPage === totalPages}

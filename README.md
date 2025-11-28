@@ -7,6 +7,8 @@ A simple **React + TypeScript** product listing application with **search, filte
 
 ---
 
+![Products List App Screenshot](./public/screenshot.png)
+
 ## ✨ Features
 
 * 🔍 **Search** products by name
